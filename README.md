@@ -27,9 +27,14 @@ Microsoft Excel (Pivot Tables, PivotCharts, formulas, Remove Duplicates, Find & 
 - *Furniture* sales (about 451,509) are close to Technology (about 470,588), but its profit margin is only about 2%.
 - *Tables* lose about 11,092 in profit, which pulls Furniture down. Chairs (13,407) and Furnishings (8,034) are profitable.
 
+## Monthly sales trend
+- Grouped orders by month and year and compared 2019 vs 2020 with a line chart
+- Total sales grew about 77% from 2019 (564,680) to 2020 (1,001,125)
+- September to December brings about 50% of all sales; December 2020 is the biggest month (166,185)
+- October dips below September and November in both years
+
 ## Files
 - SuperStore Project.xlsx: cleaned data, pivot tables and the Dashboard sheet
 
 ## Next steps
-- Monthly sales trend
 - Repeat the analysis in SQL
